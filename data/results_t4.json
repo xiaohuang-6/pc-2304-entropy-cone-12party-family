@@ -1,0 +1,165 @@
+{
+  "B4_window_and_comparisons": {
+    "B4_t_lower_exact": "0",
+    "B4_t_upper_80dps": "0.251629167387822848120405610614483175426481074359147727122419",
+    "B4_t_upper_binding": [
+      [
+        "I(c:d|)",
+        "b0 - t - 2/3"
+      ]
+    ],
+    "B4_t_upper_exact": "log2(3) - 4/3",
+    "B4_t_upper_float": 0.251629167387823,
+    "B4_t_upper_symbolic": "b0 - 2/3",
+    "bff_extreme_ray_check": {
+      "lhs": 2,
+      "rhs": 0,
+      "violation_bits": 2
+    },
+    "bff_ghz6_check": {
+      "lhs": 1,
+      "rhs": 1,
+      "violation_bits": 0
+    },
+    "bff_on_f0_plus_0p1u_X_trivial_max_excess": -10.236591668109,
+    "matus_thresholds": [
+      {
+        "inside_B4_segment": false,
+        "s": 2,
+        "t_matus": 1,
+        "tau_s_exact": "2/6",
+        "tau_s_float": 0.333333333333333
+      },
+      {
+        "inside_B4_segment": true,
+        "s": 3,
+        "t_matus": 2,
+        "tau_s_exact": "2/9",
+        "tau_s_float": 0.222222222222222
+      },
+      {
+        "inside_B4_segment": true,
+        "s": 4,
+        "t_matus": 3,
+        "tau_s_exact": "2/12",
+        "tau_s_float": 0.166666666666667
+      },
+      {
+        "inside_B4_segment": true,
+        "s": 5,
+        "t_matus": 4,
+        "tau_s_exact": "2/15",
+        "tau_s_float": 0.133333333333333
+      },
+      {
+        "inside_B4_segment": true,
+        "s": 10,
+        "t_matus": 9,
+        "tau_s_exact": "2/30",
+        "tau_s_float": 0.066666666666667
+      },
+      {
+        "inside_B4_segment": true,
+        "s": 20,
+        "t_matus": 19,
+        "tau_s_exact": "2/60",
+        "tau_s_float": 0.033333333333333
+      },
+      {
+        "inside_B4_segment": true,
+        "s": 50,
+        "t_matus": 49,
+        "tau_s_exact": "2/150",
+        "tau_s_float": 0.013333333333333
+      }
+    ],
+    "n_ssa_checked": 24,
+    "n_wm_checked": 12
+  },
+  "curve_and_asymptotics": {
+    "P_identically_zero": true,
+    "curve_points": [
+      {
+        "eps": "1e-8",
+        "x": 1e-08,
+        "x_over_eps": 0.99999998918,
+        "x_over_y": 0.040927988788,
+        "x_over_z": 1.5e-08,
+        "y": 2.4433157e-07,
+        "y_over_eps_log_inv_eps": 0.919389155568,
+        "y_over_z": 3.66498e-07,
+        "z": 0.66666640566843
+      },
+      {
+        "eps": "1e-6",
+        "x": 9.9999892e-07,
+        "x_over_eps": 0.999998917979,
+        "x_over_y": 0.056213493134,
+        "x_over_z": 1.500042e-06,
+        "y": 1.778930399e-05,
+        "y_over_eps_log_inv_eps": 0.892519017407,
+        "y_over_z": 2.6684735e-05,
+        "z": 0.66664721069709
+      },
+      {
+        "eps": "1e-4",
+        "x": 9.998918033e-05,
+        "x_over_eps": 0.999891803281,
+        "x_over_y": 0.089710722816,
+        "x_over_z": 0.000150272571,
+        "y": 0.00111457334407,
+        "y_over_eps_log_inv_eps": 0.838800022331,
+        "y_over_z": 0.001675079257,
+        "z": 0.6653854374756
+      },
+      {
+        "eps": "1e-3",
+        "x": 0.00099891851905,
+        "x_over_eps": 0.998918519054,
+        "x_over_y": 0.127634476423,
+        "x_over_z": 0.001520019787,
+        "y": 0.00782640041349,
+        "y_over_eps_log_inv_eps": 0.78532709418,
+        "y_over_z": 0.011909163026,
+        "z": 0.65717468106745
+      },
+      {
+        "eps": "0.01",
+        "x": 0.0098923321933,
+        "x_over_eps": 0.98923321933,
+        "x_over_y": 0.218361042578,
+        "x_over_z": 0.016356233456,
+        "y": 0.04530264225022,
+        "y_over_eps_log_inv_eps": 0.681872710008,
+        "y_over_z": 0.074904540035,
+        "z": 0.60480502555648
+      },
+      {
+        "eps": "0.05",
+        "x": 0.04735856373155,
+        "x_over_eps": 0.947171274631,
+        "x_over_y": 0.408324629132,
+        "x_over_z": 0.100764586428,
+        "y": 0.11598262841072,
+        "y_over_eps_log_inv_eps": 0.536717066385,
+        "y_over_z": 0.246775676114,
+        "z": 0.46999214119106
+      },
+      {
+        "eps": "0.10",
+        "x": 0.08965969522398,
+        "x_over_eps": 0.89659695224,
+        "x_over_y": 0.617525635626,
+        "x_over_z": 0.245543138259,
+        "y": 0.1451918593357,
+        "y_over_eps_log_inv_eps": 0.437071047863,
+        "y_over_z": 0.39762420229,
+        "z": 0.36514844544032
+      }
+    ],
+    "exact_leading_dQ_deps_0": "1",
+    "exact_leading_dQ_deps_0_80dps": "1.00000000000000000000000000000000000000000000000000000000000",
+    "exact_leading_dQ_deps_0_float": 1.0
+  },
+  "theorem": "T4_curve_B4_window_Matus_and_BFF"
+}

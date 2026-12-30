@@ -1,0 +1,222 @@
+{
+  "audit_schema": "dynamic_checked_by_calculation_v1",
+  "checked_by_calculation": [
+    {
+      "claim": "Row weights of Phi_s sum to m_s=2s-1 on {a,d} and m_s/s on {b,c}",
+      "computed": {
+        "diff_a": "0",
+        "diff_b": "0",
+        "diff_c": "0",
+        "diff_d": "0"
+      },
+      "flagged": false,
+      "id": "AUD-01",
+      "note": "Visually verified on rendered PNG of p. 10; exact symbolic cancellation.",
+      "source": "Peng (2026) hexagon:2612.02058v1, Table 1 (p. 10)"
+    },
+    {
+      "claim": "Printed formula uses (t^2 - 1/2) u_bc giving M_j(f_t) = (j-t)^2 - 1/2; gs txtwrite mangles fractions to (t^2-1)/2",
+      "computed": {
+        "mangled_at_j_eq_t": "-17/2",
+        "mangled_at_j_eq_tp1": "-15/2",
+        "printed_at_j_eq_t": "-1/2",
+        "printed_at_j_eq_tp1": "1/2"
+      },
+      "flagged": true,
+      "id": "AUD-02",
+      "note": "FLAGGED text-extraction trap caught by inspecting rendered PNG of p. 7.",
+      "source": "Peng (2026) hexagon:2612.02058v1, Prop. 5 (p. 7)"
+    },
+    {
+      "claim": "Extreme ray of Sigma_5 gives r+s-z = 2, RHS = 0, violation = 2 bits",
+      "computed": {
+        "lhs": 2,
+        "rhs": 0,
+        "violation_bits": 2
+      },
+      "flagged": false,
+      "id": "AUD-03",
+      "note": "Exact SymPy check matches printed Theorem 1 and Section 2.",
+      "source": "Berta, Fanizza & Fraser (2026) hexagon:2612.02554v1, Thm. 1 eq. (2) & Sec. 2"
+    },
+    {
+      "claim": "4-atom curve (x/z, y/z) enters (0,0) vertically with x/y -> 0 as eps -> 0",
+      "computed": {
+        "eps_0p1": {
+          "x_over_y": 0.61752564,
+          "x_over_z": 0.24554314,
+          "y_over_z": 0.3976242
+        },
+        "eps_1e-5": {
+          "x_over_y": 0.06912016,
+          "x_over_z": 1.5e-05,
+          "y_over_z": 0.00021706
+        }
+      },
+      "flagged": false,
+      "id": "AUD-04",
+      "note": "Tangent slope x/y shrinks monotonically toward 0; matches Fig. 1 vertical cusp.",
+      "source": "Peng (2026) hexagon:2612.02058v1, Fig. 1 (p. 7)"
+    },
+    {
+      "claim": "Unique bibliography entries without duplicates",
+      "computed": {
+        "duplicates": [
+          "https://arxiv.org/abs/2312.04074"
+        ],
+        "total_entries": 6,
+        "unique_entries": 5
+      },
+      "flagged": true,
+      "id": "AUD-05",
+      "note": "FLAGGED: arXiv:2312.04074 appears twice in PC-002304 card sources.",
+      "source": "OpenRSI PC-002304 problem card sources list (queue snapshot 2026-12-29)"
+    },
+    {
+      "claim": "JSON record endpoint reflects all accepted solutions shown on live HTML page",
+      "computed": {
+        "html_accepted": [
+          "PCR-3102",
+          "PCR-11230"
+        ],
+        "json_accepted": [
+          "PCR-3102"
+        ],
+        "missing_in_json": [
+          "PCR-11230"
+        ]
+      },
+      "flagged": true,
+      "id": "AUD-06",
+      "note": "FLAGGED: JSON record endpoint is stale relative to live HTML page and omits accepted PCR-11230.",
+      "source": "OpenRSI PC-002304 data/records/PC-002304.json vs live HTML /commons/p/PC-002304/ (2026-12-29)"
+    },
+    {
+      "claim": "Theorem 1 lowers Peng's explicit balanced family threshold by 8 parties (20 -> 12), while Chen #11230 already holds nonpolyhedrality for N >= 9",
+      "computed": {
+        "delta_peng_to_theorem1": 8,
+        "gap_above_chen_11230": 3,
+        "party_thresholds": {
+          "bochen_11230": 9,
+          "peng_2612_02058v1": 20,
+          "this_explicit_balanced_family": 12,
+          "titov_3102": 16
+        }
+      },
+      "flagged": false,
+      "id": "AUD-07",
+      "note": "Explicit scoping flag: N >= 9 nonpolyhedrality is credited to Chen #11230; Theorem 1 supplies an explicit balanced family on all of K_12.",
+      "source": "PC-2304 threshold comparison: Peng (2026) vs Titov #3102 vs Theorem 1 vs Chen #11230"
+    },
+    {
+      "claim": "C_12(s) = 3s(3s^2+2s-2) dominates b_Y and b_bp for all s >= 2; M_t(f_t) = -1/2 for t=1..5",
+      "computed": {
+        "M1_vstar": "-1",
+        "M_t_ft_plus_half_t1_to_5": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dom_k_shift_ok": true
+      },
+      "flagged": false,
+      "id": "AUD-08",
+      "note": "Exact polynomial shift s = k + 2 certificate.",
+      "source": "Internal cross-check: Theorem 1 C_12(s) polynomial and Prop. 5 witness"
+    },
+    {
+      "claim": "At p = 0.7476138334463576, two-qubit Werner state has S(XY) = 1 within 1e-12",
+      "computed": {
+        "abs_S_XY_minus_1": 1e-16,
+        "p_check": "0.7476138334463576"
+      },
+      "flagged": false,
+      "id": "AUD-09",
+      "note": "Cross-checked with 80-dps Arb bisection in Theorem 3 and ISO C++17 (earlier mental estimate 0.7476140178161174 had error 5.09e-7 and was replaced).",
+      "source": "Internal cross-check: Theorem 3 Werner p_* reference"
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "finding": "Card source 1 is Rangamani & Takayanagi (2017), 'Holographic Entanglement Entropy' (v2, 9 Jan 2017).",
+      "id": "MAN-01",
+      "source": "https://arxiv.org/abs/1609.01287"
+    },
+    {
+      "finding": "Card source 3 is Marolf, Rota & Wien (2017), 'Handlebody phases and the polyhedrality of the holographic entropy cone', JHEP 10 (2017) 069 (arXiv:1705.10736).",
+      "id": "MAN-02",
+      "source": "https://inspirehep.net/files/95b2e01eba03ec8aa2682a988b706b2c"
+    },
+    {
+      "finding": "He, Hubeny & Rota (2024), Sec. VII visually inspected via rendered PNGs (pp. 5-6): notes quantum entropy cone polyhedrality for N >= 4 remains open.",
+      "id": "MAN-03",
+      "source": "https://arxiv.org/abs/2312.04074"
+    },
+    {
+      "finding": "Christandl, Durhuus & Wolff (2023): relevant background on quantum entropy cone structure.",
+      "id": "MAN-04",
+      "source": "https://arxiv.org/abs/2306.00199"
+    },
+    {
+      "finding": "Cadney, Linden & Winter (2012): constrained quantum entropy inequalities and open question on unconstrained/balanced classical inequalities.",
+      "id": "MAN-05",
+      "source": "https://arxiv.org/abs/1107.0624"
+    },
+    {
+      "finding": "Accepted PC-2304 submission #3102 (Titov, 2026-12-18): lowers Peng's N >= 20 nonpolyhedrality to N >= 16.",
+      "id": "MAN-06",
+      "source": "https://github.com/DTitovAI/physics-commons-research"
+    },
+    {
+      "finding": "Accepted PC-2304 submission #11230 (Chen, 2026-12-28): proves K_N nonpolyhedral for N >= 9 via D_1(M) = D(M) on tight slice and partial-transpose edge filter H_{AB} = P^{Gamma_A}/c.",
+      "id": "MAN-07",
+      "source": "https://github.com/bochencs/pc2304-quantum-entropy-cone-nonpolyhedrality-nine-parties"
+    },
+    {
+      "finding": "Barez (2026): degree threshold 3 vs 4 and co-c.e.-complete pair entropies.",
+      "id": "MAN-08",
+      "source": "https://hexagonmath.org/pdf/2612.06922v1"
+    },
+    {
+      "finding": "Fanizza (2026): N=5 fully separable state violates balanced classical inequality.",
+      "id": "MAN-09",
+      "source": "https://arxiv.org/abs/2612.06097"
+    },
+    {
+      "finding": "Sun (2026): N=5 pure state violates conditioned Zhang-Yeung inequality.",
+      "id": "MAN-10",
+      "source": "https://arxiv.org/abs/2612.03820"
+    },
+    {
+      "finding": "Collins (2026): simultaneous typicality fails for 3 mixed / 4 pure parties (Higuchi-Sudbery state).",
+      "id": "MAN-11",
+      "source": "https://arxiv.org/abs/2609.25726"
+    },
+    {
+      "finding": "Drescher & Fawzi (2013), Sec. VI.C: two overlapping mixed marginals left open for simultaneous typicality.",
+      "id": "MAN-12",
+      "source": "https://arxiv.org/abs/1312.7642"
+    },
+    {
+      "finding": "Kaced & Romashchenko (2013): conditional / constrained information inequalities background.",
+      "id": "MAN-13",
+      "source": "https://arxiv.org/abs/1207.5742"
+    },
+    {
+      "finding": "Sen (2018): inner/outer quantum typicality and simultaneous smoothing background.",
+      "id": "MAN-14",
+      "source": "https://arxiv.org/abs/1806.07278"
+    },
+    {
+      "finding": "Linden & Winter (2005): first constrained non-Shannon quantum entropy inequality on 4 parties.",
+      "id": "MAN-15",
+      "source": "https://arxiv.org/abs/quant-ph/0406162"
+    }
+  ],
+  "n_checked_by_calculation": 9,
+  "n_flagged": 3,
+  "n_manual_reading_only": 15,
+  "problem": "PC-2304"
+}

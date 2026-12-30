@@ -1,0 +1,27 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "CITATION.cff": "341b9e1274a1e43fde00e4d3acc21d9ba9c681aec91c206ddc0d11c3104c944a",
+    "LICENSE": "18108bf16a5b84b68a06d16c2bb32783565eece21433beece80f025ceb2b1dcb",
+    "README.md": "1f0aa7d9adefed7dffd6df3b46ee8e3699341ca9cf91c158a97a074456d19e29",
+    "cpp/crosscheck.cpp": "abacdfc9d35862ba1d55dbb2112e852e5bee42980652bf5af3fb6fdc273ddc6c",
+    "data/audit_report.json": "6a450a1e6c2afc190f40387b3a4d0b9083efa097f7ff0b815cc33307b8d52f3b",
+    "data/cpp_crosscheck.json": "ec0ddcba9e4f2d6b53298f68ba029a3e474cd52a2c9ba4e8b8f271e0c7250b5a",
+    "data/results_t1.json": "0b5984e43edfec989c12305b1d592bd2c83f54c46ba6020b0621ee873aebce68",
+    "data/results_t2.json": "84f9f61185b0108753e91ce9c839d411bf9bef38ddc2860ee9a367e5240b85eb",
+    "data/results_t3.json": "728e54b86b19dcd29e92f897711b6e29c77e0ad4c97ee011ce7b91a55dfa1811",
+    "data/results_t4.json": "40e818d91822ee00601c067677f011ae5b8f711815373fa29e84448df29d74a2",
+    "log.md": "476ce85df3ab1033d12eacd75cd4f6627db5a1aeb7d1845f54d291939aa04440",
+    "proof.md": "fa36811337b714c4e08604974f26184e8d542156372e99ab70a40375a56ab7bf",
+    "scripts/audit_literature.py": "5331a6ed040a49dbbe251545639806c3aae7787a91ae5bc54e14d4c154035090",
+    "scripts/prove_theorem_1.py": "aecf754efdbbf75f1d64839946c72aa0042e20aa31bcbe4186d6516ef589cac2",
+    "scripts/prove_theorem_2.py": "1f76cc5ec65e4061081f2fb6769f4bd5b0b90a366776aad58ab3f09fb598b755",
+    "scripts/prove_theorem_3.py": "6b9a539edf82bd2beeac8075020f231e3697b27c37a0f5533f95d04b9d1e4732",
+    "scripts/prove_theorem_4.py": "79a3618f5222de3fbb05def538a7b56e6e4f7e9032ac0b5a248d5749e798e096",
+    "scripts/test_tamper.py": "577816dd76620e50d3cf912c640ee0cc3709a39585e16272a07e1b5a6a1138bd",
+    "trace/events.jsonl": "ec2d3403ac99495c4270dbfa09af18578c9812b8de8f150807eabc8790db75ec",
+    "verify.sh": "6c3e7a58c8111f6744d1f02da99f9cabc146f4dc216fb8d1f336da894e43c119"
+  },
+  "n_files": 20,
+  "problem": "PC-2304"
+}

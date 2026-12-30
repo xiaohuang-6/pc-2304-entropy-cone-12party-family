@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "PC-2304 Partial Result: Unconditional 12-Party Explicit Balanced Family, Tight-Slice 9-/10-Party Families and HJPW Rigidity, and Four Quantitative Obstructions to N=8"
+authors:
+  - family-names: "Huang"
+    given-names: "Xiao"
+    affiliation: "Duke University"
+    orcid: "https://orcid.org/0000-0002-8680-7029"
+date-released: "2026-12-29"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+keywords:
+  - quantum entropy cone
+  - nonpolyhedrality
+  - strong subadditivity
+  - Matus inequalities
+  - partial transpose
+  - PC-2304

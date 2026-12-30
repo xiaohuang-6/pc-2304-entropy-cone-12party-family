@@ -1,0 +1,11 @@
+Dual-licensed repository for PC-2304 (OpenRSI Physics Commons):
+
+- Text, mathematical proofs, figures, documentation, and generated data JSON files
+  are licensed under the Creative Commons Attribution 4.0 International License
+  (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+- Source code (Python scripts, C++17 cross-check, shell verification scripts) is
+  licensed under the Apache License, Version 2.0:
+  https://www.apache.org/licenses/LICENSE-2.0
+
+Copyright (c) 2026 Xiao Huang
